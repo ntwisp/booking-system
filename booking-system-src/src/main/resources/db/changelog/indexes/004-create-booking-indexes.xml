@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.9.xsd">
+
+    <changeSet id="004-create-booking-indexes" author="booking_system">
+        <comment>Create essential indexes for bookings table</comment>
+
+        <createIndex tableName="bookings" indexName="idx_bookings_expires_at">
+            <column name="expires_at"/>
+        </createIndex>
+
+        <createIndex tableName="bookings" indexName="idx_bookings_seat_status">
+            <column name="seat_id"/>
+            <column name="status"/>
+        </createIndex>
+
+        <createIndex tableName="bookings" indexName="idx_bookings_idempotency_key">
+            <column name="idempotency_key"/>
+        </createIndex>
+    </changeSet>
+</databaseChangeLog>
