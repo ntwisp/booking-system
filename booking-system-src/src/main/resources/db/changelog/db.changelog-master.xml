@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+        https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.9.xsd">
+
+    <include file="classpath:db/changelog/tables/001-create-events-table.xml"/>
+    <include file="classpath:db/changelog/tables/002-create-seats-table.xml"/>
+    <include file="classpath:db/changelog/tables/003-create-bookings-table.xml"/>
+
+    <include file="classpath:db/changelog/indexes/004-create-booking-indexes.xml"/>
+    <include file="classpath:db/changelog/indexes/005-create-seats-indexes.xml"/>
+
+</databaseChangeLog>
